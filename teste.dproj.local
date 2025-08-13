@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/06/23 07:28:32.000.272,=C:\Users\Dell\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/07/23 16:09:35.000.019,=C:\Users\Dell\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/07/28 13:11:19.000.443,=C:\Users\Dell\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/07/28 13:17:18.000.478,C:\Embarcadero\teste\U_principal.dfm=C:\Users\Dell\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2025/07/28 13:17:18.000.478,C:\Embarcadero\teste\U_principal.pas=C:\Users\Dell\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/07/28 13:17:55.000.718,C:\Embarcadero\teste\teste.dproj=C:\Users\Dell\OneDrive\Documentos\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2025/07/28 13:18:08.000.968,=C:\Embarcadero\teste\Unit1.pas</Transaction>
+    <Transaction>2025/07/28 13:18:18.000.727,C:\Embarcadero\teste\U_dm.dfm=C:\Embarcadero\teste\Unit1.dfm</Transaction>
+    <Transaction>2025/07/28 13:18:18.000.727,C:\Embarcadero\teste\U_dm.pas=C:\Embarcadero\teste\Unit1.pas</Transaction>
+    <Transaction>2025/07/28 13:30:27.000.884,=C:\Embarcadero\teste\Unit1.pas</Transaction>
+    <Transaction>2025/07/28 13:30:42.000.232,C:\Embarcadero\teste\U_clientes.pas=C:\Embarcadero\teste\Unit1.pas</Transaction>
+    <Transaction>2025/07/28 13:30:42.000.232,C:\Embarcadero\teste\U_clientes.dfm=C:\Embarcadero\teste\Unit1.dfm</Transaction>
+    <Transaction>2025/07/28 13:47:53.000.323,=C:\Embarcadero\teste\Unit1.pas</Transaction>
+    <Transaction>2025/07/28 13:48:01.000.945,C:\Embarcadero\teste\U_produtos.dfm=C:\Embarcadero\teste\Unit1.dfm</Transaction>
+    <Transaction>2025/07/28 13:48:01.000.945,C:\Embarcadero\teste\U_produtos.pas=C:\Embarcadero\teste\Unit1.pas</Transaction>
+    <Transaction>2025/07/28 14:02:12.000.694,=C:\Embarcadero\teste\Unit1.pas</Transaction>
+    <Transaction>2025/07/28 14:02:23.000.591,C:\Embarcadero\teste\U_funcionarios.dfm=C:\Embarcadero\teste\Unit1.dfm</Transaction>
+    <Transaction>2025/07/28 14:02:23.000.591,C:\Embarcadero\teste\U_funcionarios.pas=C:\Embarcadero\teste\Unit1.pas</Transaction>
+    <Transaction>2025/07/29 14:07:21.000.561,=C:\Embarcadero\teste\Unit1.pas</Transaction>
+    <Transaction>2025/07/29 14:08:22.000.870,C:\Embarcadero\teste\Unit1.dfm=C:\Embarcadero\teste\U_pedidos.dfm</Transaction>
+    <Transaction>2025/07/29 14:08:22.000.870,C:\Embarcadero\teste\Unit1.pas=C:\Embarcadero\teste\U_pedidos.pas</Transaction>
+    <Transaction>2025/07/30 13:23:27.000.089,=C:\Embarcadero\teste\Unit1.pas</Transaction>
+    <Transaction>2025/07/30 13:23:38.000.908,C:\Embarcadero\teste\U_pedidos.dfm=C:\Embarcadero\teste\Unit1.dfm</Transaction>
+    <Transaction>2025/07/30 13:23:38.000.908,C:\Embarcadero\teste\U_pedidos.pas=C:\Embarcadero\teste\Unit1.pas</Transaction>
+    <Transaction>2025/08/04 08:52:39.179,=C:\Embarcadero\teste\Unit1.pas</Transaction>
+    <Transaction>2025/08/04 08:52:49.946,C:\Embarcadero\teste\U_pedidos.pas=C:\Embarcadero\teste\Unit1.pas</Transaction>
+    <Transaction>2025/08/04 08:52:49.946,C:\Embarcadero\teste\U_pedidos.dfm=C:\Embarcadero\teste\Unit1.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
